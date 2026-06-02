@@ -1,0 +1,191 @@
+<!-- Tipo de Documento HTML5 e Definição de Idioma nativo em Português do Brasil para leitores de tela -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Metadados de codificação e responsividade universal para celulares, tablets e PCs -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Contatos | Academia Gunner</title>
+</head>
+
+<body>
+    <!-- CABEÇALHO DO SITE (Barra de Menu Superior) -->
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">Academia Gunner</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="servicos.html">SERVIÇOS</a></li>
+                    <li><a href="produtos.html">PRODUTOS</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    
+                    <!-- Gatilho de carrinho de compras associado ao contador do localStorage -->
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ÁREA PRINCIPAL DA PÁGINA DE CONTATOS -->
+    <main class="page-main contatos-main">
+        <div class="page-content wide-content">
+            <h1 class="page-title">Contatos</h1>
+            <p class="page-subtitle">Estamos aqui para ajudar. Envie-nos uma mensagem ou visite-nos pessoalmente.</p>
+
+            <!-- Grid Bilateral: Informações de Fone/Endereço à esquerda, Formulário de Mensagem à direita -->
+            <div class="contatos-grid">
+
+                <!-- Coluna da Esquerda: Informações de Contacto Físicas e Digitais -->
+                <div class="info-contacto">
+                    
+                    <!-- Item de Informação: Endereço -->
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Morada</h4>
+                            <p>Rua da Academia Gunner, 123<br>Lisboa, Portugal</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item de Informação: Telefone Fixo/Celular -->
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>+351 912 345 678</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item de Informação: E-mail de Atendimento Geral -->
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>geral@academiagunner.pt</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Item de Informação: Períodos e Horas Úteis de Atendimento -->
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Seg – Sex: 06:00 – 23:00<br>Sábado: 08:00 – 20:00<br>Domingo: 09:00 – 14:00</p>
+                        </div>
+                    </div>
+
+                    <!-- Links de Botões de Redes Sociais no bloco de contatos -->
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+
+                <!-- Coluna da Direita: Formulário de Contato Direto -->
+                <form class="form-contacto" id="formContato">
+                    
+                    <!-- Entrada de Nome do Beneficiário -->
+                    <div class="form-group">
+                        <label for="c-nome"><i class="fa-solid fa-user"></i> Nome</label>
+                        <input type="text" id="c-nome" name="nome" placeholder="O seu nome" required>
+                    </div>
+                    
+                    <!-- Entrada de E-mail de Contato -->
+                    <div class="form-group">
+                        <label for="c-email"><i class="fa-solid fa-envelope"></i> E-mail</label>
+                        <input type="email" id="c-email" name="email" placeholder="email@exemplo.com" required>
+                    </div>
+                    
+                    <!-- Entrada de Assunto Motivador da Mensagem -->
+                    <div class="form-group">
+                        <label for="c-assunto"><i class="fa-solid fa-tag"></i> Assunto</label>
+                        <input type="text" id="c-assunto" name="assunto" placeholder="Como podemos ajudar?" required>
+                    </div>
+                    
+                    <!-- Entrada de Caixa de Mensagem Extensa -->
+                    <div class="form-group">
+                        <label for="c-mensagem"><i class="fa-solid fa-message"></i> Mensagem</label>
+                        <textarea id="c-mensagem" name="mensagem" rows="5" placeholder="Escreva a sua mensagem..." required></textarea>
+                    </div>
+                    
+                    <!-- Botão de submissão do formulário -->
+                    <button type="submit" class="form-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Enviar Mensagem
+                    </button>
+                    
+                    <!-- Banner de feedback de Sucesso (revelado via add de classe no script do main.js) -->
+                    <div id="feedbackContato" class="hidden">Mensagem enviada!</div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- MENU DO CARRINHO (Deslocador Lateral) -->
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart">&times;</button>
+        </div>
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ FINAL COMPACTO -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">Academia Gunner</p>
+                <p class="footer-tagline">Malhar não fica mais fácil,<br>você que fica melhor.<br>Venha fazer parte da nossa comunidade.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Academia Gunner — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrega a engrenagem interativa -->
+    <script src="main.js"></script>
+</body>
+
+</html>

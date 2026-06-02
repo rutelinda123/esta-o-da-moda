@@ -1,0 +1,925 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+/* Zerando CSS */
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* Fundo da Tela */
+html {
+    width: 100vw;
+    height: 100vh;
+    font-size: 62.5%;
+    color: white;
+    font-family: 'Lato', sans-serif;
+
+}
+
+body {
+    background: linear-gradient(rgba(17, 17, 17, 0.8), rgba(20, 20, 20, 1)), url('img/fundo.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-position-y: 0px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/*menu -Header navBar*/
+header {
+    width: 100%;
+    height: 7vh;
+    background-color: rgba(22, 22, 22, 0.2);
+}
+
+.menu-content {
+    text-transform: uppercase;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font: size 5rem;
+}
+
+.logo {
+    font-size: 2.5rem;
+    letter-spacing: 0.4rem;
+    cursor: pointer;
+}
+
+.menu-content .list-itens {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+.menu-content .list-itens a {
+    text-decoration: none;
+    color: white;
+    padding: 1.5rem;
+    transform: 2ms ease-in;
+    position: relative;
+    font-size: medium;
+}
+
+.menu-content .list-itens a:before {
+    content: '';
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 0px;
+    height: 1px;
+    background-color: rgb(251, 255, 0);
+    transition: all 1.5s ease;
+
+}
+
+.menu-content .list-itens a:hover::before {
+    width: 100%;
+
+}
+
+/* Centro -Conteúdo Principal*/
+main {
+    height: 93vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.primary-text {
+    width: 850px;
+    font-size: 5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.second-text {
+    margin-bottom: 7rem;
+    font-size: 2rem;
+    color: rgb(165, 165, 165);
+    text-transform: uppercase;
+}
+
+/* -Botões*/
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btns button {
+    width: 250px;
+    height: 60px;
+    cursor: pointer;
+    border: 1px solid white;
+    color: white;
+    text-transform: uppercase;
+    background-color: transparent;
+    font-weight: bold;
+    letter-spacing: 0.2rem;
+    border-radius: 20px;
+    position: relative;
+    transition: 1.5s;
+}
+
+.btns button:hover {
+    color: rgb(251, 255, 0);
+    border: none;
+}
+
+/* ===== Páginas Internas (Serviços, Aulas, Agenda, Contatos) ===== */
+.page-main {
+    min-height: 93vh;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 5rem 2rem;
+}
+
+.page-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    max-width: 800px;
+    width: 100%;
+}
+
+.page-title {
+    font-size: 5rem;
+    letter-spacing: 0.3rem;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 1.5rem;
+}
+
+.page-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 2px;
+    background-color: rgb(251, 255, 0);
+}
+
+.page-subtitle {
+    font-size: 1.6rem;
+    color: rgb(165, 165, 165);
+    line-height: 1.7;
+}
+
+.btns button:before {
+    content: ' ';
+    border-radius: 20px;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    width: 0;
+    height: 60px;
+    background-color: rgb(61, 61, 61);
+    z-index: -1;
+    transition: 1s;
+
+}
+
+.btns button:hover:before {
+    width: 100%;
+}
+
+/* ===== Ajuste para páginas com mais conteúdo ===== */
+.servicos-main,
+.aulas-main,
+.contatos-main {
+    height: auto;
+    min-height: 93vh;
+    padding: 10rem 2rem;
+    align-items: flex-start;
+}
+
+.wide-content {
+    max-width: 1100px;
+    width: 100%;
+}
+
+/* ===== Cards de Serviços ===== */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    margin-top: 3rem;
+    width: 100%;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 3rem 2rem;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgb(251, 255, 0);
+}
+
+.card-icon {
+    font-size: 3.5rem;
+    color: rgb(251, 255, 0);
+    margin-bottom: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.8rem;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.card-text {
+    font-size: 1.4rem;
+    color: rgb(165, 165, 165);
+    line-height: 1.6;
+}
+
+/* ===== Tabela de Aulas ===== */
+.grade-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 3rem;
+    border-radius: 10px;
+}
+
+.grade-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.4rem;
+}
+
+.grade-table th,
+.grade-table td {
+    padding: 1.2rem 1.5rem;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.grade-table thead th {
+    background: rgba(251, 255, 0, 0.12);
+    color: rgb(251, 255, 0);
+    font-size: 1.3rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+}
+
+.grade-table td.hora {
+    font-weight: bold;
+    color: rgb(200, 200, 200);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.grade-table td.vazio {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.aula {
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.aula.crossfit {
+    background: rgba(251, 100, 0, 0.25);
+    color: rgb(255, 160, 80);
+}
+
+.aula.musculacao {
+    background: rgba(251, 255, 0, 0.15);
+    color: rgb(251, 255, 0);
+}
+
+.aula.yoga {
+    background: rgba(100, 220, 180, 0.2);
+    color: rgb(100, 220, 180);
+}
+
+.aula.pilates {
+    background: rgba(150, 100, 255, 0.2);
+    color: rgb(190, 150, 255);
+}
+
+.legenda {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.legenda-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.4rem;
+    color: rgb(200, 200, 200);
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot.crossfit {
+    background: rgb(255, 160, 80);
+}
+
+.dot.musculacao {
+    background: rgb(251, 255, 0);
+}
+
+.dot.yoga {
+    background: rgb(100, 220, 180);
+}
+
+.dot.pilates {
+    background: rgb(190, 150, 255);
+}
+
+/* ===== Formulários (Agenda e Contatos) ===== */
+.form-agenda,
+.form-contacto {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    margin-top: 3rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 1.4rem;
+    color: rgb(200, 200, 200);
+    letter-spacing: 0.05rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 1.2rem 1.5rem;
+    color: white;
+    font-size: 1.5rem;
+    font-family: 'Lato', sans-serif;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: rgb(251, 255, 0);
+}
+
+.form-group select option {
+    background: rgb(30, 30, 30);
+    color: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-btn {
+    margin-top: 1rem;
+    padding: 1.4rem 2rem;
+    background: transparent;
+    border: 1px solid rgb(251, 255, 0);
+    color: rgb(251, 255, 0);
+    font-size: 1.5rem;
+    font-family: 'Lato', sans-serif;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.form-btn:hover {
+    background: rgb(251, 255, 0);
+    color: rgb(17, 17, 17);
+}
+
+/* ===== Contatos — layout duas colunas ===== */
+.contatos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    margin-top: 3rem;
+    width: 100%;
+    align-items: start;
+}
+
+.info-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    text-align: left;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.info-icon {
+    font-size: 2.2rem;
+    color: rgb(251, 255, 0);
+    min-width: 30px;
+    padding-top: 0.3rem;
+}
+
+.info-item h4 {
+    font-size: 1.4rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+    color: rgb(220, 220, 220);
+}
+
+.info-item p {
+    font-size: 1.4rem;
+    color: rgb(165, 165, 165);
+    line-height: 1.6;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.8rem 1.5rem;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    color: white;
+    font-size: 1.4rem;
+    text-decoration: none;
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.social-btn:hover {
+    border-color: rgb(251, 255, 0);
+    color: rgb(251, 255, 0);
+}
+
+.contatos-grid .form-contacto {
+    max-width: 100%;
+    margin-top: 0;
+}
+
+/* ===== Footer ===== */
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(15, 15, 15, 0.95);
+    padding: 4rem 2rem 0;
+    font-family: 'Lato', sans-serif;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.2fr;
+    gap: 4rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-bottom: 3.5rem;
+}
+
+/* Coluna 1 — Sobre */
+.footer-logo {
+    font-size: 2rem;
+    letter-spacing: 0.35rem;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    color: white;
+}
+
+.footer-tagline {
+    font-size: 1.4rem;
+    color: rgb(165, 165, 165);
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Coluna 2 — Links */
+.footer-col h4 {
+    font-size: 1.3rem;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    color: rgb(251, 255, 0);
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    text-align: left;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 1.4rem;
+    color: rgb(165, 165, 165);
+    transition: color 0.3s ease;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+.footer-links a::before {
+    content: '›';
+    position: absolute;
+    left: 0;
+    color: rgb(251, 255, 0);
+    transition: transform 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-links a:hover::before {
+    transform: translateX(3px);
+}
+
+/* Coluna 3 — Social & Endereço */
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-social-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.7rem 1.3rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    color: rgb(165, 165, 165);
+    font-size: 1.3rem;
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.footer-social-btn:hover {
+    border-color: rgb(251, 255, 0);
+    color: rgb(251, 255, 0);
+}
+
+.footer-address {
+    font-size: 1.4rem;
+    color: rgb(165, 165, 165);
+    line-height: 1.7;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.footer-address i {
+    color: rgb(251, 255, 0);
+    font-size: 1.5rem;
+    padding-top: 0.2rem;
+    min-width: 18px;
+}
+
+/* Linha de Copyright */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    text-align: center;
+    padding: 1.8rem 2rem;
+    font-size: 1.3rem;
+    color: rgb(110, 110, 110);
+    letter-spacing: 0.04rem;
+}
+
+/* ===== Loja e Carrinho ===== */
+.loja-main {
+    min-height: 93vh;
+    height: auto;
+    padding: 10rem 2rem;
+    align-items: flex-start;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 3rem;
+    width: 100%;
+    margin-top: 3rem;
+}
+
+.produto-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    border-color: rgb(251, 255, 0);
+}
+
+.produto-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.produto-info {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-grow: 1;
+}
+
+.produto-titulo {
+    font-size: 1.8rem;
+    color: white;
+    text-transform: uppercase;
+}
+
+.produto-preco {
+    font-size: 2rem;
+    color: rgb(251, 255, 0);
+    font-weight: bold;
+}
+
+.btn-add-carrinho {
+    width: 100%;
+    padding: 1rem;
+    background: transparent;
+    border: 1px solid rgb(251, 255, 0);
+    color: rgb(251, 255, 0);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.btn-add-carrinho:hover {
+    background: rgb(251, 255, 0);
+    color: #111;
+}
+
+/* Modal Carrinho */
+.carrinho-sidemenu {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100%;
+    background: #111;
+    z-index: 1000;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.5);
+    transition: right 0.4s ease;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid rgba(251, 255, 0, 0.2);
+}
+
+.carrinho-sidemenu.active {
+    right: 0;
+}
+
+.carrinho-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 1.5rem;
+}
+
+.carrinho-header h2 {
+    font-size: 2.2rem;
+    color: rgb(251, 255, 0);
+    text-transform: uppercase;
+}
+
+.btn-close-carrinho {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+.carrinho-itens {
+    flex-grow: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.item-carrinho {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding-bottom: 1.5rem;
+}
+
+.item-carrinho-info {
+    flex-grow: 1;
+}
+
+.item-carrinho-nome {
+    font-size: 1.4rem;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.item-carrinho-preco {
+    font-size: 1.4rem;
+    color: rgb(251, 255, 0);
+}
+
+.btn-remove-item {
+    background: transparent;
+    border: none;
+    color: #ff4444;
+    cursor: pointer;
+    font-size: 1.6rem;
+}
+
+.carrinho-footer {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.carrinho-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+
+.btn-finalizar {
+    width: 100%;
+    padding: 1.5rem;
+    background: rgb(251, 255, 0);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-finalizar:hover {
+    background: rgb(220, 225, 0);
+}
+
+/* Badge no Menu */
+.cart-trigger {
+    position: relative;
+    cursor: pointer;
+}
+
+.cart-count {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgb(251, 255, 0);
+    color: #111;
+    font-size: 1rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Responsividade geral */
+@media (max-width: 1024px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .primary-text {
+        width: 100%;
+        font-size: 3.5rem;
+    }
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .contatos-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .btns {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Classes Utilitárias (Substituindo estilos inline) */
+.cart-empty-msg {
+    text-align: center !important;
+    color: #666 !important;
+    margin-top: 2rem !important;
+    font-size: 1.4rem !important;
+}
+
+.feedback-success {
+    margin-top: 20px !important;
+    padding: 15px !important;
+    border-radius: 8px !important;
+    background: rgba(0, 255, 0, 0.1) !important;
+    color: #0f0 !important;
+    border: 1px solid #0f0 !important;
+    font-size: 1.4rem !important;
+    display: block;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.active-link {
+    color: rgb(251, 255, 0) !important;
+    border-bottom: 1px solid rgb(251, 255, 0);
+}
+
+.btn-reload {
+    margin-top: 10px;
+    display: inline-block;
+    border: 1px solid #0f0;
+    color: #0f0;
+    background: transparent;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.btn-reload:hover {
+    background: rgba(0, 255, 0, 0.1);
+}

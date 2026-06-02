@@ -1,0 +1,115 @@
+<!-- Definição de documento HTML5 e especificação de idioma para acessibilidade em Português do Brasil -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Metadados de empacotamento, controle de zoom responsivo e responsividade universal -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Chamada do kit de ícones vetoriais FontAwesome -->
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    
+    <!-- Folha de estilo centralizada que contém os estilos da vitrine e do carrinho lateral -->
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Loja | Academia Gunner</title>
+</head>
+
+<body>
+    <!-- CABEÇALHO DO PORTAL (Barra de Menu Fixo) -->
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">Academia Gunner</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="servicos.html">SERVIÇOS</a></li>
+                    <li><a href="produtos.html">PRODUTOS</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    
+                    <!-- Ícone de sacola com contador operado via LocalStorage unificado -->
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA VITRINE DE PRODUTOS/SUPLEMENTAÇÃO -->
+    <main class="page-main loja-main">
+        <div class="page-content wide-content">
+            <!-- Título identificador e slogan secundário amigável de e-commerce -->
+            <h1 class="page-title">Loja Oficial</h1>
+            <p class="page-subtitle">Suplementos e acessórios de qualidade para potencializar seus treinos.</p>
+
+            <!-- Grid de Produtos estruturada onde os cartões de compra serão criados e inseridos de forma automatizada via Javascript -->
+            <div class="produtos-grid" id="produtosGrid">
+                <!-- Esses cards de produtos serão renderizados pelo main.js para facilitar a edição rápida de estoque no catálogo -->
+            </div>
+        </div>
+    </main>
+
+    <!-- MENU DO CARRINHO (Gaveta Lateral Deslocável) -->
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart">&times;</button>
+        </div>
+        
+        <!-- O container interno a seguir será alimentado com os dados de produtos salvos temporariamente pelo usuário -->
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <!-- Botão de fechamento e conclusão de simulação de compra -->
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ COMPACTO DO PORTAL -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">Academia Gunner</p>
+                <p class="footer-tagline">Malhar não fica mais fácil,<br>você que fica melhor.<br>Venha fazer parte da nossa comunidade.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Academia Gunner — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Arquivo script centralizado contendo a manipulação do DOM e carrinho de compras -->
+    <script src="main.js"></script>
+</body>
+
+</html>

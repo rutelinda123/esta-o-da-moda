@@ -1,0 +1,150 @@
+<!-- Definição de documento em padrão HTML5 e indicação de idioma nativo em Português do Brasil -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Metadados de codificação e responsividade universal para celulares, tablets e PCs -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Serviços | Academia Gunner</title>
+</head>
+
+<body>
+    <!-- HEADER BAR (Menu Superior Unificado) -->
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">Academia Gunner</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="servicos.html">SERVIÇOS</a></li>
+                    <li><a href="produtos.html">PRODUTOS</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    
+                    <!-- Gatilho do carrinho de compras com leitor dinâmico -->
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTAINER PRINCIPAL DO PORTFÓLIO DE SERVIÇOS -->
+    <main class="page-main servicos-main">
+        <div class="page-content">
+            <h1 class="page-title">Nossos Serviços</h1>
+            <p class="page-subtitle">Tudo o que precisa para transformar o seu corpo e a sua vida, num só lugar.</p>
+
+            <!-- Grid Multicolunas: Exibe os diferenciais e modalidades da academia em formato de cartões responsivos -->
+            <div class="cards-grid">
+
+                <!-- Serviço 1: Musculação -->
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3 class="card-title">Musculação</h3>                    <li><a href="aulas.html">Aulas</a></li>
+                    <p class="card-text">Equipamentos de última geração para o treino de força e hipertrofia, com acompanhamento profissional.</p>
+                </div>
+
+                <!-- Serviço 2: Cardio -->
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-person-running"></i></div>
+                    <h3 class="card-title">Cardio</h3>
+                    <p class="card-text">Esteiras, bicicletas e elípticos para treinos aeróbicos eficientes e monitorados.</p>
+                </div>
+
+                <!-- Serviço 3: Personal Trainer -->
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3 class="card-title">Personal Trainer</h3>
+                    <p class="card-text">Treinos 100% personalizados com o seu personal dedicado a alcançar os seus objetivos.</p>
+                </div>
+
+                <!-- Serviço 4: Crossfit -->
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                    <h3 class="card-title">Crossfit</h3>
+                    <p class="card-text">Alta intensidade e variedade em cada treino para queimar calorias e ganhar condicionamento.</p>
+                </div>
+
+                <!-- Serviço 5: Yoga & Pilates -->
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3 class="card-title">Yoga & Pilates</h3>
+                    <p class="card-text">Equilíbrio, flexibilidade e bem-estar mental com instrutores certificados.</p>
+                </div>
+
+                <!-- Serviço 6: Suporte Nutricional -->
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-apple-whole"></i></div>
+                    <h3 class="card-title">Nutrição</h3>
+                    <p class="card-text">Suporte nutricional para potenciar os seus resultados dentro e fora da academia.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- MENU DO CARRINHO (Lateral Flutuante) -->
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart">&times;</button>
+        </div>
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- FOOTER DA ACADEMIA -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">Academia Gunner</p>
+                <p class="footer-tagline">Malhar não fica mais fácil,<br>você que fica melhor.<br>Venha fazer parte da nossa comunidade.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Academia Gunner — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

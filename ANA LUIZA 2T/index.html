@@ -1,0 +1,133 @@
+<!-- Definição do Tipo de Documento como HTML5 e especificação do idioma padrão como Português do Brasil -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Configurações fundamentais de codificação de caracteres (UTF-8) e responsividade para dispositivos móveis -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Importação do kit de ícones FontAwesome para uso de elementos vetoriais em botões e menus -->
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    
+    <!-- Link para o arquivo de estilos CSS unificados do portal da academia -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Título exibido na aba do navegador -->
+    <title>Início | Academia Gunner</title>
+</head>
+
+<body>
+    <!-- CABEÇALHO PRINCIPAL DO SITE (Barra de Navegação Superior) -->
+    <header>
+        <div class="menu-content">
+            <!-- Nome da Academia atuando como Logo -->
+            <h1 class="logo">Academia Gunner</h1>
+            
+            <!-- Links de navegação entre as páginas internas utilizando rotas relativas -->
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="servicos.html">SERVIÇOS</a></li>
+                    <li><a href="produtos.html">PRODUTOS</a></li>
+                    <li><a href="contatos.html">CONTATOS</a></li>
+                    
+                    <!-- Gatilho de abertura do carrinho com contador dinâmico (badge) gerido via JS -->
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    
+                    <!-- Redes sociais institucionais da Academia Gunner -->
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO HERO DA PÁGINA (Destaque Principal de Mensagem de Impacto) -->
+    <main>
+        <div class="main-content">
+            <!-- Slogan Motivacional principal com tipografia imponente -->
+            <h1 class="primary-text">Malhar não fica mais fácil, Você que fica melhor!</h1>
+            <h2 class="second-text">SE INSCREVA AGORA E MUDE DE VIDA</h2>
+            
+            <!-- Botões de chamada para ação rápidos de conversão -->
+            <div class="btns">
+                <a href="agenda.html"><button class="btn-exp">Agendar aula experimental</button></a>
+                <a href="contatos.html"><button class="btn-personal">Contactar personal Trainer</button></a>
+            </div>
+        </div>
+    </main>
+
+    <!-- CONTROLLER DE MENU LATERAL DO CARRINHO (Deslizante da extrema direita) -->
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <!-- Cabeçalho interno do Carrinho contendo botão de fechamento rápido -->
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart">&times;</button>
+        </div>
+        
+        <!-- Área onde os itens selecionados na vitrine serão injetados de forma reativa pelo Javascript -->
+        <div class="carrinho-itens" id="carrinhoItens">
+            <!-- Mensagem padrão exibida previamente caso nenhum item seja adicionado -->
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        
+        <!-- Rodapé do Carrinho com totalizador monetário e chamada de finalização de pedido -->
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- RODAPÉ INSTITUCIONAL (Footer com Grid de Informações Importantes) -->
+    <footer>
+        <div class="footer-grid">
+            <!-- Coluna 1: Sobre a Marca e Slogan motivacional adicional -->
+            <div class="footer-col">
+                <p class="footer-logo">Academia Gunner</p>
+                <p class="footer-tagline">Malhar não fica mais fácil,<br>você que fica melhor.<br>Venha fazer parte da nossa comunidade.</p>
+            </div>
+
+            <!-- Coluna 2: Lista de Links Rápidos para melhorar a usabilidade e o SEO interno -->
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Redes Sociais Integradas & Endereço Físico Completo -->
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Faixa de Direitos Autorais e Ano Fiscal corrente da Academia -->
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Academia Gunner — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <!-- Importação do arquivo javascript Vanilla externo contendo a inteligência da página -->
+    <script src="main.js"></script>
+</body>
+
+</html>
